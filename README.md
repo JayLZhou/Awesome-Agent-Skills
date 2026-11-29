@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **Kite Agent Plugins** | https://github.com/kitedotnew/kite-agent-plugins | Kite design skill plus hosted MCP server for Claude Code, Codex and Cursor; agents create and edit frames, text, components and auto layout in a design file the team edits live |
 
 <a id="application-scenarios"></a>
 
