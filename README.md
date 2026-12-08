@@ -420,6 +420,8 @@ Skill-centric evaluation should measure more than final task success. Important 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
 
+| **IMBA Wallet Agent Skill & MCP** | https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent | MIT-licensed Agent Skill and MCP servers (keyless docs at https://imbawallet.com/mcp/docs + Ed25519 prepaid spend at https://imbawallet.com/mcp/spend) for virtual Visa/MC cards, 150+ country eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints |
+
 <a id="application-scenarios"></a>
 
 ## 🚀 Application Scenarios
