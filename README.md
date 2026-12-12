@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **A7s.ai (A7s Analytics) Agent Skills** | https://github.com/A7s-AI/a7s | MIT-licensed 4-skill Agent Skills suite (analytics migration, telemetry/PII code audit, 25+ AI crawler & GEO readiness, SEO/revenue triage) with offline auditors for Claude Code, Codex, Cursor, Gemini CLI, and OpenCode, paired with the A7s.ai remote MCP server (41 native MCP tools at https://a7s.ai/mcp) |
 
 <a id="application-scenarios"></a>
 
