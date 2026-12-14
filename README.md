@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **open-backlink-kit** | https://github.com/Alexanderhe1212/open-backlink-kit | Zero-dependency MIT SKILL.md, CLI, and local stdio MCP server for 13-point zero-JS SEO & GEO (AI Search) auditing, crawler/schema checks, and white-hat backlink tracking for Claude Code, Codex, and Cursor |
 
 <a id="application-scenarios"></a>
 
