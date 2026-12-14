@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **Health Vietnam Clinical & Nutrition Skills** | https://github.com/healthvietnam/healthvietnam.com | 5 open `SKILL.md` skills for Claude Code, Codex, Cursor, Antigravity & Windsurf covering 8-language evidence-based medical Q&A with red-flag triage, blood-test interpretation (HbA1c, CKD-EPI 2021 eGFR, FIB-4, lipids, SI units), WHO Asia-Pacific BMI/GLP-1 nutrition & maternal/sleep wellness backed by a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`). CC BY 4.0 |
 
 <a id="application-scenarios"></a>
 
