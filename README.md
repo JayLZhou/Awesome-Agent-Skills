@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **Magic Hour Skills** | https://github.com/magichourhq/skills | MIT-licensed Agent Skills for Codex, Claude Code, and compatible agents to run AI video, image, and audio generation and editing workflows (image-to-video, lip sync, character consistency, product visuals) via the Magic Hour MCP server or API (https://magichour.ai) |
 
 <a id="application-scenarios"></a>
 
