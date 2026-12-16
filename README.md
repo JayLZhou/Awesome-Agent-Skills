@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **Auto-Empirical-Research-Skills** | https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills | Agent skills for empirical social-science research: econometrics, causal inference, Stata/R/Python, tables and replication; 1,100+ security-audited skills in 78 collections |
 
 <a id="application-scenarios"></a>
 
