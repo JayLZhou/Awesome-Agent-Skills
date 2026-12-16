@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **Grip (gripui)** | https://github.com/DO-SAY-GO/grip-plugin | Local browser automation skill (`SKILL.md`), CLI, and stdio MCP server (`com.gripui/grip`) driving Chrome (CDP) or Firefox (WebDriver BiDi) with structured page state (`gripui hud`), numbered action refs (`gripui do <n>`), and mid-run `human-drives`/`agent-drives` handoff; free plugin wrapper, paid DOSAYGO Grip license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier) at https://gripui.com |
 
 <a id="application-scenarios"></a>
 
