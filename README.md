@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **USPS Physical Mail & Handwritten Letters MCP** | https://github.com/FlicLabs/usps-mail-mcp | Zero-API-key MIT Agent Skill (`skills/usps-physical-mail/SKILL.md`) and Streamable HTTP/stdio MCP server (`https://mcpmails.com/mcp/physical`, 17 tools) for sending real USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail + Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC |
 
 <a id="application-scenarios"></a>
 
