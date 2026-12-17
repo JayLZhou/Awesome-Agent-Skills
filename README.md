@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **GiftAnalyzer** | https://github.com/theguysaccount/giftanalyzer-mcp | SKILL.md skill and remote Streamable HTTP MCP / HTTP x402 server for Claude Code, Codex, Cursor, and Antigravity that checks 2026 holiday shipping cutoffs, previews live eBay, Etsy, Amazon, and Open Library gifts free, and runs paid AI social-profile gift curation |
 
 <a id="application-scenarios"></a>
 
