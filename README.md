@@ -160,6 +160,7 @@ These works provide the infrastructure layer for agent skills: tool use, protoco
 - (arXiv 2023) *ToolLLM* [[Paper](https://arxiv.org/abs/2307.16789)]
 - (Anthropic 2024) *Model Context Protocol (MCP)* [[Paper](https://www.anthropic.com/news/model-context-protocol)]
 - (OpenAI 2023) *Function Calling* [[Paper](https://openai.com/blog/function-calling-and-other-api-updates)]
+- (Zenodo 2026) *Tool Differentia: Relational Static Analysis for AI Agent Tool Descriptions* [[Paper](https://doi.org/10.5281/zenodo.21820025)]
 - (NeurIPS 2020) *RAG* [[Paper](https://arxiv.org/abs/2005.11401)]
 - (EMNLP 2020) *DPR* [[Paper](https://aclanthology.org/2020.emnlp-main.550/)]
 - (arXiv 2025) *In-depth Analysis of Graph-based RAG in a Unified Framework* [[Paper](https://arxiv.org/abs/2503.04338)]
