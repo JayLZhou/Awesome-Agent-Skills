@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **BlenderAPI Remote MCP Skill** | https://github.com/BlenderAPI/blenderapi-mcp | MIT `SKILL.md` and client configs for Claude Code, Codex, Cursor and VS Code that preflight, quote and render Blender `.blend` scenes in Cycles through a remote MCP server, with a hard spend cap per job and SHA-256 verified frames; rendering uses prepaid credit |
 
 <a id="application-scenarios"></a>
 
