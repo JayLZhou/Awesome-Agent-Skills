@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **JOps for Jenkins** | https://github.com/PerrinYong/jops-for-jenkins | Agent-first SKILL.md skill, Codex/Claude Code plugin, and zero-dependency Go 1.24 CLI (jops) that packages repeatable Jenkins CI/CD setup, compact build tracking, failure diagnosis, and artifact verification into deterministic commands while preserving full Jenkins configuration depth |
 
 <a id="application-scenarios"></a>
 
