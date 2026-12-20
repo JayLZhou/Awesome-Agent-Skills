@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **EU E-Invoice & SEPA Banking Skill** | https://github.com/francis-lhj1994/eu-einvoice-skill | MIT `SKILL.md` skill and 9-tool local/Streamable-HTTP MCP workflow for Claude Code, Cursor, Codex, and Windsurf covering European EN 16931 e-invoicing (XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b, Peppol BIS 3.0), DATEV EXTF & French FEC accounting exports, and ISO 20022 SEPA `pain.001` / `camt.053` reconciliation |
 
 <a id="application-scenarios"></a>
 
