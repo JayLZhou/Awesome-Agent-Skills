@@ -419,9 +419,9 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **DIYPets Creator** | https://github.com/smresponsibilities/diypets/tree/main/skills/diypets-creator | Skill + MCP server that creates, rigs and animates SVG desktop mascots through a native Rust binary (`diypets mcp`, stdio); visible pets require the desktop app running |
 
 <a id="application-scenarios"></a>
-
 ## 🚀 Application Scenarios
 
 <p align="center">
