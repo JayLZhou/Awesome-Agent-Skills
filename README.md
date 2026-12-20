@@ -422,6 +422,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 | **DIYPets Creator** | https://github.com/smresponsibilities/diypets/tree/main/skills/diypets-creator | Skill + MCP server that creates, rigs and animates SVG desktop mascots through a native Rust binary (`diypets mcp`, stdio); visible pets require the desktop app running |
 
 <a id="application-scenarios"></a>
+
 ## 🚀 Application Scenarios
 
 <p align="center">
