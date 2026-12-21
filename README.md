@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **traxy** | https://github.com/traxy-ai/traxy-plugin | Agent skills (SKILL.md) and remote OAuth MCP server (https://api.traxy.ai/api/v1/mcp) for B2B lead discovery, ICP prospecting, and LinkedIn and email outbound with human approval before outreach sends |
 
 <a id="application-scenarios"></a>
 
