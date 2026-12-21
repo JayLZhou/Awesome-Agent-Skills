@@ -419,6 +419,7 @@ Skill-centric evaluation should measure more than final task success. Important 
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
+| **daily-100-fund** | https://github.com/cp3hxc/daily-100-fund | Zero-dependency Python mutual fund DCA Agent Skill (SKILL.md) for Claude Code, Codex, Cursor, WorkBuddy, and OpenClaw with transparent rules, dry-run simulation, and a public live dashboard |
 
 <a id="application-scenarios"></a>
 
