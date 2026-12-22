@@ -416,10 +416,10 @@ Skill-centric evaluation should measure more than final task success. Important 
 | **skillZs** | https://skillzs.dev/ | Agent Skills discovery, guides, and security resources |
 | **Agent Coordinator** | https://github.com/alanhoff/agent-coordinator | Per-user Codex skill that coordinates dependency-aware work inline or through optional specialists, records local state, reconciles uncertain work before retry, and reruns authored checks at closeout |
 | **Mnemoverse** | https://github.com/mnemoverse/mcp-memory-server | Hosted memory over MCP for coding agents: tell it a recalled memory helped or misled and it re-ranks what comes back next, and memory rooms are shared across accounts; ships the CC0 agent-memory-discipline skill for when to recall and when to save |
+| **Taskade Skills** | https://github.com/taskade/skills | Official SKILL.md skills for Claude Code, Codex, Grok Build (formerly Cursor) and other agents that plan, launch, check and fix Taskade Genesis apps, AI agents and automations in a Taskade workspace through the hosted Taskade MCP server, and that write code against the Taskade API |
 
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
-| **Taskade Skills** | https://github.com/taskade/skills | SKILL.md skills for Claude Code, Codex and Cursor that plan, check, fix and publish Taskade Genesis apps and edit projects and AI agents through the hosted Taskade MCP server, which needs a paid Taskade plan |
 
 <a id="application-scenarios"></a>
 
