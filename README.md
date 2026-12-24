@@ -418,8 +418,8 @@ Skill-centric evaluation should measure more than final task success. Important 
 | **Mnemoverse** | https://github.com/mnemoverse/mcp-memory-server | Hosted memory over MCP for coding agents: tell it a recalled memory helped or misled and it re-ranks what comes back next, and memory rooms are shared across accounts; ships the CC0 agent-memory-discipline skill for when to recall and when to save |
 | **Research Toolkit** | https://github.com/rrrrrredy/research-toolkit | Research methods, source and claim tracking, saved progress, and independent report review for AI agents; Skill with optional plugin and local MCP workflow tools |
 | **YouTube Transcript Skills** | https://github.com/tubeagentkit/youtube-transcript-skills | SKILL.md skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw that fetch YouTube transcripts, search videos and browse channels and playlists via the GetYouTubeTranscript API |
-| **Chord Skill** | https://github.com/getchordlabs/chord/tree/main/skills/chord | On-chain market data, best-route swap quotes and unsigned swap transactions on eight EVM chains through the Chord API; the skill never signs or sends, and every swap needs the user's confirmation (MIT) |
-| **MoltNode Skills** | https://github.com/tuantqse90/moltnode-mcp/tree/main/skills | Keyless JSON-RPC reads on 31 blockchains through MoltNode by Chord, Chord swap quotes with an unsigned transaction and simulation, and a candlestick chart skill (MIT) |
+| **Chord Skill** | https://github.com/getchordlabs/chord/tree/main/skills/chord | On-chain market data, best-route swap quotes and unsigned swap transactions on EVM chains through the Chord API; the skill never signs or sends, and every swap needs the user's confirmation (MIT) |
+| **MoltNode Skills** | https://github.com/tuantqse90/moltnode-mcp/tree/main/skills | Keyless JSON-RPC reads on many blockchains through MoltNode by Chord, Chord swap quotes with an unsigned transaction and simulation, and a candlestick chart skill (MIT) |
 
 <a id="application-scenarios"></a>
 
