@@ -336,6 +336,7 @@ Skill evolution studies how skills are revised, validated, optimized, synchroniz
 - (arXiv 2026) *MemRL* [[Paper](https://arxiv.org/abs/2601.03192)]
 - (arXiv 2026) *MemSkill* [[Paper](https://arxiv.org/abs/2602.02474)]
 - (arXiv 2025) *MemEvolve* [[Paper](https://arxiv.org/abs/2512.18746)]
+- (arXiv 2026) *Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction* [[Paper](https://arxiv.org/abs/2611.10439)]
 
 #### Governance, Trust, and Ecosystem Risk
 
